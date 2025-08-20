@@ -1,0 +1,1 @@
+# taro_78kart_bot
